@@ -1,49 +1,111 @@
-<img src="docs/icon.png" width="96" align="right" alt="Мой дневник">
+<div align="center">
+  <img src="docs/icon.png" width="118" alt="Мой дневник">
+  <h1>Мой дневник</h1>
+  <p><b>Оценки, домашние задания, расписание, итоги и калькулятор четвертной для e-Schools — в одном лёгком Android-приложении.</b></p>
 
-# Мой дневник
+  [![Версия](https://img.shields.io/github/v/release/Bkaclcat/Moy-Dnevnik?style=for-the-badge&label=версия&color=0a84ff)](https://github.com/Bkaclcat/Moy-Dnevnik/releases/latest)
+  [![Скачиваний](https://img.shields.io/github/downloads/Bkaclcat/Moy-Dnevnik/total?style=for-the-badge&label=скачиваний&color=30d158)](https://github.com/Bkaclcat/Moy-Dnevnik/releases)
+  [![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#установка)
+  [![Автообновление](https://img.shields.io/badge/автообновление-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](#-автообновление)
+  [![Сайт](https://img.shields.io/badge/сайт-GitHub%20Pages-5e5ce6?style=for-the-badge&logo=githubpages&logoColor=white)](https://bkaclcat.github.io/Moy-Dnevnik/)
 
-[![Версия](https://img.shields.io/github/v/release/Bkaclcat/Moy-Dnevnik?style=for-the-badge&label=версия&color=0a84ff)](https://github.com/Bkaclcat/Moy-Dnevnik/releases/latest)
-[![Скачать APK](https://img.shields.io/badge/Скачать-Moy--Dnevnik.apk-30d158?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Bkaclcat/Moy-Dnevnik/releases/latest/download/Moy-Dnevnik.apk)
+  <br>
 
-Android-приложение **«Мой дневник»** для учеников **e-Schools**: оценки, домашние задания, расписание, итоговые отметки и прогресс — в одном приложении. Начиная с версии **3.8** приложение само проверяет обновления на GitHub.
+  <a href="https://github.com/Bkaclcat/Moy-Dnevnik/releases/latest/download/Moy-Dnevnik.apk">
+    <img src="https://img.shields.io/badge/⬇%20Скачать%20APK-0a84ff?style=for-the-badge&logoColor=white" alt="Скачать APK" height="44">
+  </a>
+  &nbsp;
+  <a href="https://bkaclcat.github.io/Moy-Dnevnik/">
+    <img src="https://img.shields.io/badge/🌐%20Сайт%20приложения-1c1c1e?style=for-the-badge" alt="Сайт приложения" height="44">
+  </a>
+  &nbsp;
+  <a href="https://github.com/Bkaclcat/Moy-Dnevnik/releases">
+    <img src="https://img.shields.io/badge/📦%20Все%20версии-1c1c1e?style=for-the-badge" alt="Все версии" height="44">
+  </a>
+</div>
 
-## Скачать
+---
 
-**Последняя версия: 3.8** · **[⬇️ Скачать APK](https://github.com/Bkaclcat/Moy-Dnevnik/releases/latest/download/Moy-Dnevnik.apk)** · [Все версии](https://github.com/Bkaclcat/Moy-Dnevnik/releases)
+## 📸 Скриншоты
 
-Кнопка «Скачать APK» сразу начинает загрузку файла `Moy-Dnevnik.apk`. Установка: открыть скачанный файл → разрешить установку из этого источника (если Android спросит) → **«Установить»**.
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="docs/screenshots/home.jpg" width="210" alt="Главное"><br><sub><b>Главное</b><br>ДЗ, каникулы с секундами, последние оценки</sub></td>
+      <td align="center"><img src="docs/screenshots/progress.jpg" width="210" alt="Прогресс"><br><sub><b>Прогресс</b><br>Оценки, сортировка и цели</sub></td>
+      <td align="center"><img src="docs/screenshots/finals.jpg" width="210" alt="Итоги"><br><sub><b>Итоги</b><br>Один карандашик и средний балл</sub></td>
+      <td align="center"><img src="docs/screenshots/calc.jpg" width="210" alt="Калькулятор четвертной"><br><sub><b>Калькулятор</b><br>Выбор, замена и удаление оценок</sub></td>
+    </tr>
+  </table>
+</div>
 
-> Если установлена версия **3.7 или раньше**, один раз установи 3.8 вручную поверх старой версии — вход, дневник и настройки сохранятся. Дальше новые версии будут предлагаться автоматически.
+## ✨ Возможности
 
-## Автоматическое обновление
+| | Возможность | Что умеет |
+|---|---|---|
+| ⭐ | **Оценки и средний балл** | Все оценки по предметам, средний балл за четверть и год, сортировка по названию, количеству и дате |
+| 🎯 | **Итоги и желаемые отметки** | Один карандашик на всю таблицу: нажми на любую клетку и выбери цель — средний балл пересчитается сразу |
+| 🧮 | **Калькулятор четвертной** | Пробные оценки, замена и удаление любой оценки нажатием, клавиатура 10–1, подсказки и цель по среднему баллу |
+| ✅ | **Домашние задания** | Список ДЗ по дням, отметки о выполнении, таймер на задание, переключатель «Д/з на другие дни» |
+| 🗓 | **Расписание и уроки** | Уроки по дням и неделям, ближайший урок показывается за день до него |
+| ⏳ | **Каникулы** | Таймер до каникул по центру карточки — с днями, часами, минутами и секундами |
+| 🎨 | **Свой стиль** | Форма и палитра оценок, цвет и форма снежинок, собственное окно выбора цвета |
+| 🔔 | **Что нового** | Изменения оценок, ДЗ и записей учителей + история обновлений самого приложения |
+| 🔄 | **Автообновления** | При входе приложение проверяет новые версии на GitHub и предлагает скачать обновление в один клик |
 
-При каждом входе в приложение (версия 3.8+):
+## 📲 Установка
 
-1. Приложение запрашивает последний выпуск в разделе [Releases](https://github.com/Bkaclcat/Moy-Dnevnik/releases/latest) через GitHub API.
-2. Если на GitHub версия новее установленной, появляется окно **«Доступно обновление»** с описанием изменений.
-3. Нажимаешь **«Скачать»** — открывается ссылка GitHub в браузере, и APK сразу скачивается. Если браузер покажет предупреждение о файле APK, подтверди загрузку («Скачать» / «Download anyway»).
-4. Открываешь загруженный файл и нажимаешь **«Обновить»**. Имя пакета (`by.rd.moydnevnik`) и подпись не меняются, поэтому Android обновляет приложение поверх старого, а дневник, вход и настройки остаются на месте.
+1. Нажми **«Скачать APK»** — файл `Moy-Dnevnik.apk` сразу начнёт загружаться с GitHub.
+2. Открой скачанный файл и разреши установку из этого источника, если Android спросит.
+3. Войди в e-Schools — приложение само загрузит оценки, ДЗ, расписание и записи учителей.
 
-Дополнительно:
+> **Важно:** если установлена версия **3.7 или раньше**, один раз установи актуальную версию вручную поверх старой — вход, дневник и настройки сохранятся. Дальше новые версии будут предлагаться автоматически.
 
-- напоминание о новой версии появляется на вкладке **«Главное»**;
-- в **«Профиль → О программе»** есть кнопка **«Проверить обновления»**, а при наличии новой версии — быстрый переход к скачиванию.
+## 🔄 Автообновление
 
-## Версии
+Начиная с версии **3.8** приложение при каждом входе проверяет последний релиз на GitHub:
+
+1. Запрашивает последний выпуск через GitHub API.
+2. Если версия новее установленной — показывает окно **«Доступно обновление»** со списком изменений.
+3. Кнопка **«Скачать»** открывает прямую ссылку GitHub в браузере — APK скачивается сразу. Если Chrome предупредит о файле APK, подтверди загрузку.
+4. Открой скачанный файл и нажми **«Обновить»** — подпись та же, поэтому данные и вход сохраняются.
+
+Дополнительно: напоминание о новой версии появляется на вкладке **«Главное»**, а в **«Профиль → О программе»** есть кнопка **«Проверить обновления»**.
+
+## 🆕 Что нового в 3.9
+
+- Калькулятор четвертной переделан как на макете: средний балл «9.00» и прогноз крупно, оценки кружками, клавиатура 10–1, `←` и `C`.
+- Оценку можно выбрать нажатием: она подсвечивается белой рамкой, рядом появляется красный крестик для удаления; новая цифра с клавиатуры заменяет выбранную оценку.
+- Кнопка «+» снимает выбор, чтобы добавить новую оценку; `←` удаляет выбранную или последнюю, `C` сбрасывает изменения к оценкам из дневника.
+
+## 📦 Версии
 
 | Версия | Что нового | Ссылки |
 |---|---|---|
-| **3.8** | Автоматическая проверка обновлений на GitHub, окно «Доступно обновление», кнопка «Скачать» с прямой загрузкой APK, ручная проверка в профиле | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.8/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.8) |
-| 3.7 | Свой цвет снежинок в фирменном окне с палитрой и ползунками; палитры оценок «Классическая» и «Зелёная» стали заметно различаться | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.7/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.7) |
-| 3.6 | «Итоги»: сначала предметы с оценками; полугодия зафиксированы в режиме редактирования; каникулы со секундами; настройки оформления; обновления приложения в «Что нового» | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.6/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.6) |
-| 3.5 | Без разделения полугодий; сортировка в «Текущем»; один карандаш в «Итогах»; компактные недавние оценки; индикатор обновления | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.5/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.5) |
+| **3.9** | Новый калькулятор четвертной: выбор, замена и удаление оценок, клавиатура 10–1, средний балл и прогноз | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9) |
+| 3.8 | Автоматическая проверка обновлений на GitHub, окно «Доступно обновление», кнопка «Скачать», проверка в профиле | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.8/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.8) |
+| 3.7 | Свой цвет снежинок в фирменном окне; палитры оценок «Классическая» и «Зелёная» заметно различаются | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.7/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.7) |
+| 3.6 | «Итоги»: сначала предметы с оценками; полугодия зафиксированы; каникулы с секундами; настройки оформления | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.6/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.6) |
+| 3.5 | Без разделения полугодий; сортировка в «Текущем»; один карандаш в «Итогах»; компактные недавние оценки | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.5/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.5) |
 | 3.4 | Предметы за полугодие и улучшения расписания | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.4/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.4) |
-| 3.3 | Оформление «прозрачное стекло» с мягким свечением фона; желаемые отметки и средний балл с ними в «Итогах» | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.3/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.3) |
+| 3.3 | Оформление «прозрачное стекло»; желаемые отметки и средний балл с ними | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.3/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.3) |
 | 3.2 | Улучшения стабильности и интерфейса | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.2/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.2) |
-| 3.1 | Вкладки «Главное», «Дневник», «Прогресс», «Профиль»; обновлённый облик приложения | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.1/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.1) |
+| 3.1 | Вкладки «Главное», «Дневник», «Прогресс», «Профиль»; обновлённый облик | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.1/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.1) |
 
 Полный список изменений — в [CHANGELOG.md](CHANGELOG.md).
 
-## Для разработчика
+## 🌐 Сайт проекта
 
-Как выпустить новую версию, чтобы она автоматически пришла пользователям, — в [RELEASING.md](RELEASING.md).
+Красивая страница-визитка с описанием, скриншотами и кнопкой загрузки: **[bkaclcat.github.io/Moy-Dnevnik](https://bkaclcat.github.io/Moy-Dnevnik/)**
+
+## 🛠 Для разработчика
+
+- **Платформа:** Android WebView, один HTML/JS-файл интерфейса + нативный мост для фоновой загрузки e-Schools и открытия ссылок GitHub в браузере.
+- **Пакет:** `by.rd.moydnevnik`, минимальная версия Android 8.0 (API 26).
+- **Релизы:** как выпустить новую версию, чтобы она автоматически пришла пользователям, — в [RELEASING.md](RELEASING.md).
+
+---
+
+<div align="center">
+  <sub>Неофициальное приложение для учеников e-Schools. Данные хранятся только на устройстве.</sub>
+</div>

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Мой дневник — оценки, ДЗ и расписание e-Schools</title>
+  <meta name="description" content="Мой дневник для e-Schools: оценки, домашние задания, расписание, итоги, калькулятор оценок и автоматические обновления с GitHub.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:title" content="Мой дневник — e-Schools в одном приложении">
+  <meta property="og:description" content="Оценки, ДЗ, расписание, итоги и калькулятор четвертной. Бесплатно, с автообновлениями.">
+  <meta property="og:image" content="icon.png">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow glow-1"></div>
+<div class="glow glow-2"></div>
+<div class="glow glow-3"></div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">
+      <img src="icon.png" alt="Мой дневник" width="38" height="38">
+      <span>Мой дневник</span>
+    </a>
+    <nav class="top-nav">
+      <a href="#features">Возможности</a>
+      <a href="#screens">Скриншоты</a>
+      <a href="#install">Установка</a>
+      <a href="#versions">Версии</a>
+      <a class="gh" href="https://github.com/Bkaclcat/Moy-Dnevnik" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <div class="pill"><span class="dot"></span> e-Schools · Android · Автообновления</div>
+      <h1>Твой дневник<br><span class="grad">всегда под рукой</span></h1>
+      <p class="lead">Оценки, средний балл, домашние задания, расписание, итоги и калькулятор четвертной — в одном лёгком приложении с тёмным дизайном.</p>
+      <div class="cta">
+        <a class="btn primary" id="downloadBtn" href="https://github.com/Bkaclcat/Moy-Dnevnik/releases/latest/download/Moy-Dnevnik.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>
+          Скачать APK
+        </a>
+        <a class="btn ghost" href="https://github.com/Bkaclcat/Moy-Dnevnik/releases" target="_blank" rel="noopener">Все версии</a>
+      </div>
+      <div class="meta">
+        <span id="verChip" class="chip">Версия 3.9</span>
+        <span class="chip">Android 8.0+</span>
+        <span class="chip">~120 КБ</span>
+        <span class="chip">Бесплатно</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="phone phone-main">
+        <div class="phone-bar"></div>
+        <img src="screenshots/home.jpg" alt="Главный экран приложения «Мой дневник»" loading="eager">
+      </div>
+      <div class="float-card fc1">
+        <b>9.0</b>
+        <span>средний балл</span>
+      </div>
+      <div class="float-card fc2">
+        <b>→ 3.9</b>
+        <span>обновление с GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap stats">
+    <div class="stat"><b>10</b><span>разделов и экранов</span></div>
+    <div class="stat"><b>0 ₽</b><span>без рекламы и подписок</span></div>
+    <div class="stat"><b>1 клик</b><span>до обновления</span></div>
+    <div class="stat"><b>~120 КБ</b><span>размер APK</span></div>
+  </section>
+
+  <section id="features" class="wrap section">
+    <div class="section-head">
+      <span class="eyebrow">Возможности</span>
+      <h2>Всё, что нужно каждый день</h2>
+      <p>Приложение само загружает данные с e-Schools и показывает их в удобном виде — без лишних кнопок.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="ico ico-blue">★</div>
+        <h3>Оценки и средний балл</h3>
+        <p>Все оценки по предметам, средний балл за четверть и год, сортировка по названию, количеству или дате.</p>
+      </article>
+      <article class="card">
+        <div class="ico ico-green">◎</div>
+        <h3>Итоги и желаемые отметки</h3>
+        <p>Итоговая таблица с одним карандашиком: нажми на любую клетку и выбери цель — средний балл пересчитается сразу.</p>
+      </article>
+      <article class="card">
+        <div class="ico ico-purple">±</div>
+        <h3>Калькулятор четвертной</h3>
+        <p>Добавляй пробные оценки, меняй или удаляй любую нажатием, а клавиатура 10–1 и подсказки помогут узнать прогноз.</p>
+      </article>
+      <article class="card">
+        <div class="ico ico-orange">✓</div>
+        <h3>Домашние задания</h3>
+        <p>Список ДЗ по дням, отметки о выполнении, таймер на задание и переключатель «Д/з на другие дни».</p>
+      </article>
+      <article class="card">
+        <div class="ico ico-cyan">◷</div>
+        <h3>Расписание и каникулы</h3>
+        <p>Уроки по дням и неделям, ближайший урок за день до него и таймер до каникул с секундами.</p>
+      </article>
+      <article class="card">
+        <div class="ico ico-pink">↻</div>
+        <h3>Автообновления</h3>
+        <p>При входе приложение проверяет новые версии на GitHub и предлагает скачать обновление в один клик.</p>
+      </article>
+      <article class="card">
+        <div class="ico ico-yellow">✦</div>
+        <h3>Свой стиль</h3>
+        <p>Форма и палитра оценок, цвет и форма снежинок, «Что нового» с историей обновлений приложения.</p>
+      </article>
+      <article class="card">
+        <div class="ico ico-red">✎</div>
+        <h3>Записи учителей</h3>
+        <p>Замечания и комментарии, изменения оценок и ДЗ — в ленте «Что нового» с уведомлениями.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="screens" class="wrap section">
+    <div class="section-head">
+      <span class="eyebrow">Скриншоты</span>
+      <h2>Тёмный интерфейс, продуманный до мелочей</h2>
+      <p>Стеклянные карточки, крупные оценки и аккуратная типографика на телефоне и планшете.</p>
+    </div>
+    <div class="screens">
+      <figure class="shot">
+        <div class="phone"><div class="phone-bar"></div><img src="screenshots/home.jpg" alt="Главный экран" loading="lazy"></div>
+        <figcaption>Главное: ДЗ, каникулы, последние оценки</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><div class="phone-bar"></div><img src="screenshots/progress.jpg" alt="Прогресс и итоги" loading="lazy"></div>
+        <figcaption>Прогресс: оценки, сортировка и цели</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><div class="phone-bar"></div><img src="screenshots/finals.jpg" alt="Итоги" loading="lazy"></div>
+        <figcaption>Итоги: один карандашик и средний балл</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><div class="phone-bar"></div><img src="screenshots/calc.jpg" alt="Калькулятор четвертной" loading="lazy"></div>
+        <figcaption>Калькулятор: выбор, замена и удаление оценок</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="install" class="wrap section">
+    <div class="section-head">
+      <span class="eyebrow">Установка</span>
+      <h2>Три шага до дневника</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Скачай APK</h3>
+        <p>Нажми «Скачать APK» — файл <code>Moy-Dnevnik.apk</code> сразу начнёт загружаться с GitHub.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Разреши установку</h3>
+        <p>Открой скачанный файл и разреши установку из этого источника, если Android спросит.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Войди в e-Schools</h3>
+        <p>Введи логин и пароль от e-Schools — приложение само загрузит оценки, ДЗ и расписание.</p>
+      </div>
+    </div>
+    <div class="callout">
+      <div class="callout-ico">↻</div>
+      <div>
+        <h3>Дальше обновления приходят сами</h3>
+        <p>Начиная с версии 3.8 приложение при каждом входе проверяет релизы на GitHub. Если вышла новая версия — появится окно с кнопкой «Скачать». Один раз установи 3.8+ вручную, если у тебя более старая версия — вход и настройки сохранятся.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="versions" class="wrap section">
+    <div class="section-head">
+      <span class="eyebrow">История</span>
+      <h2>Что нового</h2>
+      <p>Полный список изменений — в <a href="https://github.com/Bkaclcat/Moy-Dnevnik/blob/main/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG.md</a>.</p>
+    </div>
+    <div class="versions" id="versionsList">
+      <article class="ver-card current">
+        <div class="ver-head"><b>3.9</b><span class="tag">последняя</span><a href="https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9" target="_blank" rel="noopener">Release ↗</a></div>
+        <ul>
+          <li>Калькулятор четвертной переделан: средний балл и прогноз крупно, оценки кружками, клавиатура 10–1.</li>
+          <li>Оценку в калькуляторе можно выбрать нажатием, заменить другой цифрой или удалить красным крестиком.</li>
+          <li>Кнопка ← удаляет выбранную или последнюю оценку, C сбрасывает изменения, «+» снимает выбор.</li>
+        </ul>
+      </article>
+      <article class="ver-card">
+        <div class="ver-head"><b>3.8</b><a href="https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.8" target="_blank" rel="noopener">Release ↗</a></div>
+        <ul>
+          <li>Автоматическая проверка обновлений на GitHub при входе.</li>
+          <li>Окно «Доступно обновление» с описанием изменений и кнопкой «Скачать».</li>
+          <li>Напоминание на «Главном» и кнопка «Проверить обновления» в профиле.</li>
+        </ul>
+      </article>
+      <article class="ver-card">
+        <div class="ver-head"><b>3.7</b><a href="https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.7" target="_blank" rel="noopener">Release ↗</a></div>
+        <ul>
+          <li>Свой цвет снежинок в фирменном окне с палитрой и ползунками.</li>
+          <li>Палитры оценок «Классическая» и «Зелёная» теперь заметно различаются.</li>
+        </ul>
+      </article>
+      <article class="ver-card">
+        <div class="ver-head"><b>3.6</b><a href="https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.6" target="_blank" rel="noopener">Release ↗</a></div>
+        <ul>
+          <li>«Итоги»: сначала предметы с оценками; полугодия зафиксированы в режиме редактирования.</li>
+          <li>Каникулы по центру и с секундами, переключатель «Д/з на другие дни».</li>
+          <li>Настройка формы и цветов оценок, цвета и формы снежинок; обновления приложения в «Что нового».</li>
+        </ul>
+      </article>
+    </div>
+    <div class="center"><a class="btn ghost" href="https://github.com/Bkaclcat/Moy-Dnevnik/releases" target="_blank" rel="noopener">Все релизы на GitHub ↗</a></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="brand"><img src="icon.png" alt="" width="32" height="32"><span>Мой дневник</span></div>
+    <p>Неофициальное приложение для учеников e-Schools. Данные хранятся только на устройстве.</p>
+    <div class="foot-links">
+      <a href="https://github.com/Bkaclcat/Moy-Dnevnik" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/Bkaclcat/Moy-Dnevnik/releases" target="_blank" rel="noopener">Релизы</a>
+      <a href="https://github.com/Bkaclcat/Moy-Dnevnik/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Изменения</a>
+      <a href="https://github.com/Bkaclcat/Moy-Dnevnik/blob/main/RELEASING.md" target="_blank" rel="noopener">Для разработчика</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
