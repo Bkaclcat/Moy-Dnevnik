@@ -74,15 +74,17 @@
 
 Дополнительно: напоминание о новой версии появляется на вкладке **«Главное»**, а в **«Профиль → О программе»** есть кнопка **«Проверить обновления»**.
 
-## 🆕 Что нового в 3.9.11
+## 🆕 Что нового в 3.9.12
 
-- Профиль: убран блок «Школа» с автоматически подтягиваемым названием — остались пользователь, дневник, настройки, статистика и «О программе».
+- Оптимизация для плавной работы на средних телефонах (включая Redmi Note 13): убраны тяжёлые размытия подложек, снег рисуется легче и ставится на паузу при прокрутке и открытых окнах, поиск по ДЗ обновляется без лишних перерисовок.
+- Фоновый градиент вынесен в отдельный фиксированный слой, уменьшены тени карточек, таймеры не трогают DOM во время прокрутки.
 
 ## 📦 Версии
 
 | Версия | Что нового | Ссылки |
 |---|---|---|
-| **3.9.11** | В «Профиле» убран блок «Школа» с автоматически подтягиваемым названием | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.11/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.11) |
+| **3.9.12** | Оптимизация для плавности на средних телефонах: без тяжёлых размытий, легче снег и перерисовки | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.12/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.12) |
+| 3.9.11 | В «Профиле» убран блок «Школа» с автоматически подтягиваемым названием | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.11/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.11) |
 | 3.9.10 | В «Прогрессе» убраны выбор учебного года и карточка «Средний балл» | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.10/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.10) |
 | 3.9.9 | Новые оценки в «Последних оценках» показываются в начале списка, рядом с заголовком — счётчик «+N» | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.9/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.9) |
 | 3.9.8 | Калькулятор: убраны цель «Хочу средний балл» и подсказка «сколько нужно десяток» — только средний балл и прогноз | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.8/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.8) |
