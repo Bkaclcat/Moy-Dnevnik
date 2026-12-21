@@ -74,17 +74,16 @@
 
 Дополнительно: напоминание о новой версии появляется на вкладке **«Главное»**, а в **«Профиль → О программе»** есть кнопка **«Проверить обновления»**.
 
-## 🆕 Что нового в 3.9.10
+## 🆕 Что нового в 3.9.11
 
-- Прогресс: убран выбор учебного года рядом с четвертями — всегда показываются оценки текущего учебного года.
-- Прогресс: убрана отдельная карточка «Средний балл» — остались четверти, калькулятор, «Весь год», сортировка и список предметов с оценками.
-- Обновлён скриншот раздела «Прогресс» на сайте и в README.
+- Профиль: убран блок «Школа» с автоматически подтягиваемым названием — остались пользователь, дневник, настройки, статистика и «О программе».
 
 ## 📦 Версии
 
 | Версия | Что нового | Ссылки |
 |---|---|---|
-| **3.9.10** | В «Прогрессе» убраны выбор учебного года и карточка «Средний балл» | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.10/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.10) |
+| **3.9.11** | В «Профиле» убран блок «Школа» с автоматически подтягиваемым названием | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.11/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.11) |
+| 3.9.10 | В «Прогрессе» убраны выбор учебного года и карточка «Средний балл» | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.10/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.10) |
 | 3.9.9 | Новые оценки в «Последних оценках» показываются в начале списка, рядом с заголовком — счётчик «+N» | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.9/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.9) |
 | 3.9.8 | Калькулятор: убраны цель «Хочу средний балл» и подсказка «сколько нужно десяток» — только средний балл и прогноз | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.8/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.8) |
 | 3.9.7 | Калькулятор: подсказка о цели учитывает округление прогноза — при среднем 8,5 и прогнозе 9 цель уже достигнута | [Скачать](https://github.com/Bkaclcat/Moy-Dnevnik/releases/download/v3.9.7/Moy-Dnevnik.apk) · [Release](https://github.com/Bkaclcat/Moy-Dnevnik/releases/tag/v3.9.7) |
